@@ -201,13 +201,14 @@ canvas#snow{position:fixed;inset:0;pointer-events:none;z-index:60}
 .fixbox input{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #d6c39c;background:#fff;color:#1a1a1a}
 
 /* ---------- gingerbread ---------- */
-.heartstage{position:relative;max-width:min(560px,62vh);margin:0 auto}
+.heartstage{position:relative;max-width:min(560px,68vh);margin:0 auto}
 .heartstage svg{width:100%;height:auto;display:block}
-.icing{position:absolute;left:17%;right:17%;top:19%;bottom:26%;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:4px 6px;text-align:center}
-.icing button{border:0;background:transparent;color:#fff;font-family:var(--script);font-size:21px;line-height:1.15;padding:2px 3px;
-  text-shadow:0 1px 0 rgba(0,0,0,.25),0 0 6px rgba(255,255,255,.3)}
-.icing .ph{color:rgba(255,255,255,.55);font-family:var(--body);font-size:15px}
-@media (max-width:600px){.icing button{font-size:17px}}
+.icing{position:absolute;left:14%;right:14%;top:16%;bottom:21%;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:6px 6px;text-align:center}
+.icing button{border:2px solid #fff;border-radius:10px;background:#fffaf0;color:#3b1f0c;font-family:var(--body);font-weight:700;font-size:16px;line-height:1.2;padding:4px 8px;
+  box-shadow:0 2px 0 rgba(0,0,0,.35)}
+.icing button.right{border-color:#1f6b4a;background:#e3f4ea}
+.icing .ph{color:#fff;font-family:var(--body);font-size:16px;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+@media (max-width:600px){.icing button{font-size:14px;padding:3px 6px}}
 .tray{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
 .tile{border:0;border-radius:12px;padding:10px 13px;font-size:15.5px;font-weight:600;background:linear-gradient(#fffaf0,#f4e2bf);color:#4a2a14;
   box-shadow:0 3px 0 #c9a46a,0 4px 10px rgba(0,0,0,.25)}
@@ -1001,7 +1002,7 @@ Three things, if you have the time:
 
 Thank you – I owe you one.
 Thanks, Karen`,
-    source: "Juliane Schäuble, “Der Präsident bleibt sich treu”, DIE ZEIT No. 49/2026, 11 November 2026 – a commentary.",
+    source: "Juliane Schäuble, “Der Präsident bleibt sich treu”, DIE ZEIT No. 49/2026, 11 November 2026 – a commentary.", ws: "WS2 – Der Präsident bleibt sich treu",
     gist: [
       "ll. 1–11: Hours after the defeat, Trump holds a press conference at the building site of his ballroom – Corinthian columns, marble, chandeliers – and says building relaxes him.",
       "ll. 12–14: The author: no scene could show more clearly the gap between the President and the voters.",
@@ -1034,7 +1035,7 @@ I realise this is not really what your office is for, and I will understand comp
 
 Yours sincerely,
 Margaret Ellsworth`,
-    source: "“Schere öffnet sich weiter: Musk, Zuckerberg und Co. bauen Reichtum aus – Rest der USA bleibt zurück”, cash.ch, 30 January 2026 (text: Bloomberg).",
+    source: "“Schere öffnet sich weiter: Musk, Zuckerberg und Co. bauen Reichtum aus – Rest der USA bleibt zurück”, cash.ch, 30 January 2026 (text: Bloomberg).", ws: "Mediation – Schere öffnet sich weiter",
     gist: [
       "¶1: Fed data, Q3 2025: the top 1 % hold 31.7 % of the nation’s wealth = 55 trillion dollars, almost as much as the bottom 90 % together. Inequality is rising again after years of stability; main driver: three years of strong stock-market gains.",
       "¶2: Moritz Kuhn (University of Mannheim): the rich hold shares, middle- and working-class families hold homes whose values have lagged – ‘a race between the housing market and the stock market’.",
@@ -1064,13 +1065,26 @@ Please keep it brief. We are not looking for a translation, and we are certainly
 Sincerely,
 Frances Doyle
 Office of Admissions`,
-    source: "“Schere öffnet sich weiter …”, cash.ch, 30 January 2026 (text: Bloomberg).",
+    source: "“Schere öffnet sich weiter …”, cash.ch, 30 January 2026 (text: Bloomberg).", ws: "Mediation – Schere öffnet sich weiter",
     gistFrom: "ellsworth"
   },
   albersA: {
     label: "Where we come from", type: "Article", colour: "#6b3e1f",
     situation: "Your partner school in England runs a series called ‘Where we come from’ in its online school magazine. In it, students from partner schools across Europe explain how their countries have been shaped by migration. Write an article for the magazine in which you outline how Germany has become a country of immigration.",
     source: "Miriam Albers, “Gekommen, um zu bleiben”, Zeitfenster – Magazin für Politik und Gesellschaft, 14 October 2026.",
+    de: {
+      title: "Gekommen, um zu bleiben",
+      sub: "Deutschland hat sich lange schwergetan, sich als Einwanderungsland zu sehen. Dabei prägt Migration das Land seit Jahrzehnten – und auch die Sprache, mit der wir darüber reden.",
+      by: "Von Miriam Albers · Zeitfenster – Magazin für Politik und Gesellschaft, 14. Oktober 2026",
+      paras: [
+        "Am 10. September 1964 steigt am Bahnhof Köln-Deutz ein Mann aus dem Zug, der nicht ahnt, dass er gleich Geschichte schreiben wird. Armando Rodrigues de Sá, ein Zimmermann aus einem kleinen Dorf in Portugal, wird mit Blumen, einer Urkunde und einem nagelneuen Moped empfangen. Er ist der millionste „Gastarbeiter“ der Bundesrepublik. Das Foto von ihm auf dem Moped ging damals durch die Zeitungen, das Moped selbst steht heute im Haus der Geschichte in Bonn.",
+        "Hinter der feierlichen Szene steckte nüchterne Wirtschaftspolitik. Im Wirtschaftswunder der Nachkriegszeit fehlten Arbeitskräfte, vor allem in Fabriken, im Bergbau und auf dem Bau. Deshalb schloss die Bundesregierung ab 1955 sogenannte Anwerbeabkommen, zuerst mit Italien, später unter anderem mit Spanien, Griechenland, der Türkei, Portugal und Jugoslawien. Das Wort „Gast“ verriet, was man erwartete: Die Männer und Frauen sollten einige Jahre arbeiten und dann wieder gehen. Tatsächlich kehrten von den rund 14 Millionen, die bis 1973 kamen, etwa elf Millionen zurück – auch Rodrigues de Sá, der 1970 nach einem Arbeitsunfall nach Portugal ging. Doch viele blieben und holten ihre Familien nach, auch nach dem Anwerbestopp, mit dem die Regierung 1973 während der Ölkrise die Anwerbung beendete. Der Schweizer Schriftsteller Max Frisch hatte das schon 1965 mit Blick auf sein eigenes Land so formuliert: „Man hat Arbeitskräfte gerufen, und es kommen Menschen.“ Auch die DDR holte ausländische Beschäftigte ins Land, vor allem aus Vietnam und Mosambik. Diese sogenannten Vertragsarbeiter lebten meist abgeschottet von der Bevölkerung.",
+        "Nach dem Fall des Eisernen Vorhangs veränderte sich die Einwanderung erneut. Allein in den 1990er-Jahren kamen rund zwei Millionen Spätaussiedler, vor allem aus der ehemaligen Sowjetunion. Ihre Vorfahren waren oft schon vor Jahrhunderten nach Osteuropa ausgewandert, als deutschstämmige Familien hatten sie Anspruch auf die deutsche Staatsbürgerschaft. Gleichzeitig flohen Hunderttausende vor den Kriegen im ehemaligen Jugoslawien, 1992 stellten knapp 440.000 Menschen einen Asylantrag. Die Stimmung kippte: In Rostock-Lichtenhagen, Mölln und Solingen griffen Rechtsextreme Asylunterkünfte und Wohnhäuser von Migranten an, Menschen starben. 1993 beschlossen die großen Parteien den sogenannten Asylkompromiss, der das Grundrecht auf Asyl deutlich einschränkte.",
+        "Politisch hielt sich lange ein Satz, den Regierungen jahrzehntelang wiederholten: „Deutschland ist kein Einwanderungsland.“ Erst um die Jahrtausendwende setzte ein Umdenken ein. Seit 2000 können in Deutschland geborene Kinder ausländischer Eltern unter bestimmten Bedingungen Deutsche werden, das Zuwanderungsgesetz von 2005 führte Integrationskurse mit Sprachunterricht ein. Im Jahr 2015 kamen dann rund 890.000 Asylsuchende, viele aus Syrien, Afghanistan und dem Irak. Bundeskanzlerin Angela Merkel sagte „Wir schaffen das“, an vielen Bahnhöfen begrüßten Freiwillige die Ankommenden – die sogenannte Willkommenskultur. Zugleich wuchs der Zuspruch für Parteien, die Einwanderung ablehnen. 2022 suchten schließlich mehr als eine Million Menschen aus der Ukraine Schutz in Deutschland.",
+        "Wie sehr Migration das Land verändert hat, zeigen die Zahlen. Seit 2005 erfasst das Statistische Bundesamt, wie viele Menschen einen „Migrationshintergrund“ haben. Gemeint ist jede Person, die selbst oder von der mindestens ein Elternteil nicht mit deutscher Staatsangehörigkeit geboren wurde. Inzwischen trifft das auf mehr als jeden vierten Menschen in Deutschland zu. Doch der Begriff ist umstritten. Kritiker bemängeln, dass er sehr unterschiedliche Menschen in einen Topf wirft: die Enkelin italienischer Gastarbeiter, die in Stuttgart geboren ist und nie woanders gelebt hat, ebenso wie einen Geflüchteten, der vor einem Jahr angekommen ist. Zudem sei das Wort im Alltag zu einem Etikett geworden, das Menschen als „anders“ markiert – oft schon wegen ihres Aussehens oder Namens. Eine Expertenkommission der Bundesregierung empfahl deshalb 2021, lieber von „Eingewanderten und ihren Nachkommen“ zu sprechen. Das Statistische Bundesamt verwendet inzwischen zusätzlich den engeren Begriff „Einwanderungsgeschichte“: Er gilt nur für Menschen, die selbst eingewandert sind oder deren beide Eltern eingewandert sind.",
+        "Elif, 17, kennt die Debatte aus eigener Erfahrung. Ihre Großmutter kam 1969 aus der Türkei nach Stuttgart, um bei einem Autozulieferer zu arbeiten. „Auf dem Papier habe ich einen Migrationshintergrund“, sagt sie. „Aber wenn mich jemand fragt, wo ich herkomme, sage ich: aus Stuttgart-Feuerbach. Und dann kommt meistens: Nein, wo kommst du wirklich her?“ Solche Fragen seien selten böse gemeint, aber sie zeigten, dass viele noch nicht akzeptiert hätten, was längst Realität sei. Rund sechzig Jahre nach der Ankunft von Armando Rodrigues de Sá ist Deutschland ein Einwanderungsland – ob es sich so nennt oder nicht."
+      ]
+    },
     gist: [
       "¶1: 1964 – the millionth ‘Gastarbeiter’, Armando Rodrigues de Sá, arrives in Cologne and is given a moped.",
       "¶2: 1955–1973 – recruitment agreements (Italy, Spain, Greece, Turkey, Portugal, Yugoslavia); ‘guests’ expected to leave; about 11 of 14 million returned, but many stayed and brought their families; GDR ‘contract workers’ from Vietnam and Mozambique.",
@@ -1084,12 +1098,12 @@ Office of Admissions`,
     label: "Words that divide", type: "Article", colour: "#7a141c",
     situation: "An international youth website on identity and diversity has launched a series called ‘Words that divide’. In it, young people introduce a controversial term from their own language. Write an article for this website in which you present the German term ‘Migrationshintergrund’ and the debate about it.",
     source: "Miriam Albers, “Gekommen, um zu bleiben”, Zeitfenster, 14 October 2026.",
-    gistFrom: "albersA"
+    gistFrom: "albersA", deFrom: "albersA"
   },
   tekkal: {
     label: "German Dream", type: "Email", colour: "#9e2029",
     situation: "Your British exchange partner Sam is preparing a presentation for a Sociology class on how European countries deal with the integration of immigrants and their children, and has asked you for an example from Germany. Based on an interview, write Sam an email in which you present Düzen Tekkal’s own migrant background and outline how her initiative ‘German Dream’ aims to promote integration and social cohesion in Germany.",
-    source: "Dorothee Nolte, “Wertevermittlung in der Schule. Für Ronny aus Pasewalk und Fatma aus Neukölln”, Tagesspiegel, 4 June 2019 – an interview.",
+    source: "Dorothee Nolte, “Wertevermittlung in der Schule. Für Ronny aus Pasewalk und Fatma aus Neukölln”, Tagesspiegel, 4 June 2019 – an interview.", ws: "WS3 – Mock Exam",
     gist: [
       "¶1: Tekkal’s ‘German dream’: freedom, rule of law, security are not to be taken for granted. One of eleven children of a Yazidi family; she became a journalist and war reporter in Iraq; her association hawar.help.",
       "¶2: German Dream is non-partisan: ‘values ambassadors’ visit schools and tell their life stories – 50 prominent (e.g. Janina Kugel, Cem Özdemir, Katja Riemann) and 100 non-prominent ones (e.g. army officer Edip Demir).",
@@ -1151,11 +1165,13 @@ Linda`,
 function materialHTML(id, open = false) {
   const t = TASKS[id]; let h = "";
   if (t.mail) h += `<details class="material"${open ? " open" : ""}><summary>✉️ The email you received</summary><div class="mail">${esc(t.mail)}</div></details>`;
-  if (t.de) {
-    h += `<details class="material"${open ? " open" : ""}><summary>📰 The German text (new – read it!)</summary><div class="de"><p><b>${esc(t.de.title)}</b><br><i>${esc(t.de.sub)}</i><br><small>${esc(t.de.by)}</small></p>${t.de.paras.map((p, i) => `<p><span class="pn">¶${i + 1}</span>${esc(p)}</p>`).join("")}</div><div class="src">${esc(FICT)}</div></details>`;
-  } else {
-    const g = t.gist || TASKS[t.gistFrom].gist;
-    h += `<details class="material"${open ? " open" : ""}><summary>📰 The German text – what each part is about</summary><div class="de">${g.map(p => `<p>${esc(p)}</p>`).join("")}</div><div class="src">You know this text from class. Source: ${esc(t.source)}</div></details>`;
+  const g = t.gist || (t.gistFrom && TASKS[t.gistFrom].gist);
+  const de = t.de || (t.deFrom && TASKS[t.deFrom].de);
+  if (g) h += `<details class="material"${open ? " open" : ""}><summary>📰 The German text – what each part is about</summary><div class="de">${g.map(p => `<p>${esc(p)}</p>`).join("")}</div><div class="src">You know this text from class. Source: ${esc(t.source)}</div></details>`;
+  if (de) {
+    h += `<details class="material"${open ? " open" : ""}><summary>📄 ${t.fresh ? "The German text (new – read it!)" : "The original German text"}</summary><div class="de"><p><b>${esc(de.title)}</b><br><i>${esc(de.sub)}</i><br><small>${esc(de.by)}</small></p>${de.paras.map((p, i) => `<p><span class="pn">¶${i + 1}</span>${esc(p)}</p>`).join("")}</div><div class="src">${t.fresh ? esc(FICT) : "Source: " + esc(t.source)}</div></details>`;
+  } else if (t.ws) {
+    h += `<details class="material"${open ? " open" : ""}><summary>📄 The original German text</summary><div class="de"><p>The full German text is on your worksheet <b>‘${esc(t.ws)}’</b>. Have it ready while you work on this task.</p><p style="margin:0">Newspaper and magazine articles are protected by copyright, so the original cannot be published on this website.</p></div><div class="src">Source: ${esc(t.source)}</div></details>`;
   }
   return h;
 }
@@ -1638,45 +1654,43 @@ const SNOW = [
   { cat: "articles", c: ["The most guest workers", "came from Turkey", "after 1961."], b: 0, f: ["Most guest workers"], why: "‘most’ = die meisten – no ‘the’." }
 ];
 
-/* tiles: correct order; x: distractor tiles [text, why] */
+/* tiles: all pieces of a correct sentence, in the correct order; note: why this order works */
 const GINGER = [
   { type: "Email", part: "Opening + source", reader: "Karen Vogel (‘Thanks, Karen’)", tiles: ["Thanks for your email –", "of course I can help.", "The article you mentioned", "is a commentary by Juliane Schäuble", "in DIE ZEIT,", "a German weekly paper."],
-    x: [["is a news report by Juliane Schäuble", "It is a commentary – that is why you attribute its judgements."], ["a German paper that is always right.", "An opinion about the source."]] },
+    note: "Thank her first, then name the source: text type, author, paper – and explain the paper with an appositive (‘a German weekly paper’)." },
   { type: "Email", part: "Passing on a judgement", reader: "Karen Vogel", tiles: ["According to the author,", "Trump is not much help", "to his party", "and seems to drift", "through the days after the election."],
-    x: [["Trump is clearly no help", "‘clearly’ makes it your verdict."], ["– and I agree.", "Your opinion has no place here."]] },
+    note: "‘According to the author,’ goes first – that makes clear the judgement is the author’s, not yours." },
   { type: "Email", part: "Greeting + opening", reader: "Margaret Ellsworth (‘Yours sincerely’)", tiles: ["Dear Ms Ellsworth,", "Thank you for your email", "and your kind words about the institute.", "I am happy to answer your questions", "on behalf of the Carl-Schurz-Haus."],
-    x: [["Dear Margaret,", "Too familiar for this reader."], ["Dear Sir or Madam,", "You know her name."], ["as a private person.", "You answer for the institute."]] },
+    note: "Greeting on its own line, then a capital letter. ‘on behalf of …’ shows your role: you write for the institute." },
   { type: "Email", part: "Setting out positions", reader: "Margaret Ellsworth", tiles: ["The article does not present a single view:", "while Emmanuel Saez supports", "a one-off tax on billionaires,", "some Democrats warn", "that it could drive tech companies", "out of California."],
-    x: [["some Democrats rightly warn", "‘rightly’ is your judgement."], ["a 5 per cent tax on all Americans,", "Inaccurate: it is a tax on billionaires in California."]] },
+    note: "A colon introduces the explanation; ‘while …, …’ contrasts two positions in one sentence. No comma before ‘that’." },
   { type: "Email", part: "Naming the source", reader: "Ms Frances Doyle", tiles: ["The article,", "whose title roughly translates as", "‘The Gap Keeps Widening’,", "appeared on cash.ch,", "a Swiss business news website,", "on 30 January 2026."],
-    x: [["whose title translates word for word as", "Paraphrase the title – don’t translate it word for word."], ["on 30.1.2026.", "German date format."]] },
+    note: "The non-defining relative clause (‘whose title …’) sits between commas, right after ‘The article’. Date in English format: 30 January 2026." },
   { type: "Email", part: "The explanation offered", reader: "Ms Frances Doyle", tiles: ["The main explanation offered", "is the stock market:", "wealthy households hold", "most of their wealth in shares,", "while middle-class families", "mainly own homes."],
-    x: [["which is deeply unfair,", "Your comment."], ["is the tax system:", "Not what the article says."]] },
+    note: "Statement – colon – explanation. ‘while’ contrasts the two groups." },
   { type: "Email", part: "Conclusion + sign-off", reader: "Ms Frances Doyle", tiles: ["In short,", "the article presents", "several positions", "rather than a single view.", "Kind regards,"],
-    x: [["In my opinion,", "She does not want your view."], ["Love,", "Far too personal."]] },
+    note: "A concluding signal (‘In short,’) opens the last sentence; the sign-off comes at the very end, on its own line." },
   { type: "Email", part: "Conclusion + sign-off", reader: "Karen Vogel", tiles: ["To sum up,", "the article describes a President", "who carries on", "as if nothing had happened.", "I hope that helps!", "All the best,"],
-    x: [["Yours faithfully,", "For letters to unknown people – not here."], ["and that is outrageous.", "Your opinion."]] },
+    note: "Sum up first, then a friendly closing line, then the sign-off." },
   { type: "Email", part: "Opening", reader: "Sam (‘Cheers, Sam’)", tiles: ["Thanks for your email –", "great to hear", "your presentation is coming along!", "I’ve found a German example", "for you."],
-    x: [["I am pleased to inform you that", "Too stiff for a friend."], ["the best integration idea ever", "Your opinion."]] },
+    note: "For a friend: short, warm and informal – contractions (‘I’ve’) are fine here." },
   { type: "Article", part: "Headline", reader: "‘Where we come from’ (school magazine)", tiles: ["From ‘Guests’", "to Neighbours:", "How Germany Became", "a Country of Immigration"],
-    x: [["Came to Stay:", "The German headline, translated."], ["Thank You,", "An opinion in the headline."]] },
+    note: "Short catchy part – colon – informative part. Headlines have no full stop; important words take capitals." },
   { type: "Article", part: "Hook", reader: "‘Where we come from’", tiles: ["Have you ever wondered", "why so many German families", "have roots", "in Italy, Turkey, Poland", "or Kazakhstan?"],
-    x: [["Dear readers,", "No greeting in an article."], ["– and isn’t that wonderful?", "Your opinion as a rhetorical question."]] },
-  { type: "Article", part: "Purpose + source", reader: "‘Where we come from’", tiles: ["For your series ‘Where we come from’,", "I would like to outline", "how Germany has become", "a country of immigration.", "My source is an article by Miriam Albers", "in the German magazine Zeitfenster."],
-    x: [["I would like to tell you what I think about", "Not your opinion – the article’s content."], ["translated word for word.", "Mediation is not translation."]] },
-  { type: "Article", part: "Explaining a German term", reader: "‘Where we come from’", tiles: ["From 1955,", "the West German government signed", "so-called recruitment agreements", "with countries such as Italy and Turkey", "to bring in workers", "for its booming post-war economy."],
-    x: [["so-called ‘Anwerbeabkommen’", "A German word nobody explains."], ["for its ‘Wirtschaftswunder’.", "Unexplained German term."]] },
+    note: "A question that speaks to the readers directly. Note the word order in the indirect question: ‘why so many families have …’ (no ‘do’)." },
+  { type: "Article", part: "Purpose + source", reader: "‘Where we come from’", tiles: ["For this series,", "I would like to outline", "how Germany has become", "a country of immigration.", "My source is an article by Miriam Albers", "in the German magazine Zeitfenster."],
+    note: "Purpose first, then the source. Indirect question again: ‘how Germany has become …’." },
+  { type: "Article", part: "Explaining a German term", reader: "‘Where we come from’", tiles: ["From 1955 onwards,", "West Germany recruited", "so-called ‘Gastarbeiter’ –", "literally ‘guest workers’ –", "from countries such as Italy and Turkey."],
+    note: "Keep the German word in quotation marks and explain it straight away, between dashes." },
   { type: "Article", part: "Introducing the term", reader: "‘Words that divide’ (youth website)", tiles: ["One word", "that divides opinion in Germany", "is ‘Migrationshintergrund’ –", "literally", "‘migration background’."],
-    x: [["that should be banned in Germany", "Your opinion."], ["is ‘migration background’ –", "The series is about the German word."]] },
+    note: "A defining relative clause (‘that divides …’) needs no commas. The German term comes first, the literal translation follows." },
   { type: "Article", part: "Reporting the debate", reader: "‘Words that divide’", tiles: ["Critics argue", "that the term", "lumps very different people together", "and has become a label", "that marks people as ‘different’."],
-    x: [["Critics rightly argue", "‘rightly’ – your judgement."], ["Everybody agrees", "Inaccurate – it is a debate."]] },
-  { type: "Article", part: "Conclusion", reader: "‘Where we come from’", tiles: ["In short,", "sixty years after the millionth guest worker arrived,", "Germany has become a country of immigration –", "whether it calls itself one or not."],
-    x: [["Thanks for reading!", "No goodbye in an article."], ["and that is a good thing.", "Your opinion."]] },
+    note: "Reporting verb + ‘that’ – no comma. The criticism is clearly the critics’, not yours." },
+  { type: "Article", part: "Conclusion", reader: "‘Where we come from’", tiles: ["In short,", "more than sixty years after the millionth guest worker arrived,", "Germany has become a country of immigration –", "whether it calls itself one or not."],
+    note: "Concluding signal – time phrase – main statement. The present perfect (‘has become’) links the past with today." },
   { type: "Article", part: "Hook + topic", reader: "‘How the vote is counted’ (youth website)", tiles: ["Imagine", "you could choose your voters", "before they choose you.", "That, in short,", "is what gerrymandering means."],
-    x: [["I think that", "No ‘I think’ in a mediation."], ["– a dirty trick", "Your judgement."]] }
+    note: "‘Imagine …’ pulls the readers in; the second sentence names the topic of the article." }
 ];
-
-/* each ingredient: [text, in?, why] */
 const PUNCH = [
   { task: "karen", ing: [
     ["The Republicans’ heaviest midterm defeat in about fifty years: more than 40 House seats and at least seven Senate seats lost", 1, "Answers question 1."],
@@ -2294,12 +2308,13 @@ const Ginger = {
   },
   show() {
     const it = this.items[this.i]; this.tries = 0; this.placed = [];
-    const pool = shuffle([...it.tiles.map((t, k) => ({ id: "t" + k, t })), ...it.x.map((x, k) => ({ id: "x" + k, t: x[0], why: x[1] }))]);
+    let pool = shuffle(it.tiles.map((t, k) => ({ id: "t" + k, t })));
+    while (pool.length > 2 && pool.every((p, k) => p.id === "t" + k)) pool = shuffle(pool);
     this.pool = pool;
     $("#stBody").innerHTML = `<div class="dark" style="margin-bottom:12px"><div class="row"><div><div class="kicker">Heart ${this.i + 1} of ${this.items.length} · ${esc(it.type)}</div>
         <div style="font-family:var(--display);font-size:21px;color:var(--gold)">${esc(it.part)}</div><div style="opacity:.85">Reader: ${esc(it.reader)}</div></div><span class="spacer"></span>
         <div class="hearts-row">${this.made.map(() => `<span style="width:26px">${GB_ICON}</span>`).join("")}</div></div>
-        <p class="lead" style="margin:8px 0 0">Tap the pieces in the right order to pipe the sentence onto the heart. <b>Careful:</b> some pieces do not belong – they sound right but break a rule.</p></div>
+        <p class="lead" style="margin:8px 0 0">All the pieces belong to one correct model sentence – you only have to put them in the right order. Tap them one after the other to pipe the sentence onto the heart; tap a piece on the heart to take it off again.</p></div>
       <div class="heartstage">${HEART_SVG}<div class="icing" id="icing"></div></div>
       <div class="tray" id="tray">${pool.map(p => `<button class="tile" data-id="${p.id}">${esc(p.t)}</button>`).join("")}</div>
       <div class="row" style="justify-content:center;margin-top:14px"><button class="btn ghost" id="gClear" style="color:var(--cream)">Clear</button><button class="btn gold" id="gCheck">Ice it! ✓</button></div>
@@ -2318,19 +2333,16 @@ const Ginger = {
   check() {
     if (this.locked) return;
     const it = this.items[this.i], n = it.tiles.length;
-    if (!this.placed.length) { toast("Pipe some pieces onto the heart first."); return; }
-    const ok = this.placed.length === n && this.placed.every((id, k) => id === "t" + k);
+    if (this.placed.length < n) { toast(`Use all the pieces: ${this.placed.length} of ${n} are on the heart.`); return; }
+    const ok = this.placed.every((id, k) => id === "t" + k);
     if (ok) return this.done(true);
     this.tries++;
-    const bad = this.placed.filter(id => id[0] === "x").map(id => this.pool.find(p => p.id === id));
-    let msg = "";
-    if (bad.length) msg = `<b>Pieces that do not belong:</b><br>${bad.map(p => `“${esc(p.t)}” – ${esc(p.why)}`).join("<br>")}`;
-    else if (this.placed.length < n) msg = "Some pieces are still missing.";
-    else msg = "All the right pieces – but the order is not right yet.";
-    $$("#icing button").forEach(b => { const id = this.placed[+b.dataset.k]; if (id[0] === "x") b.style.textDecoration = "line-through"; });
+    let first = 0; while (this.placed[first] === "t" + first) first++;
+    const msg = first === 0 ? "The sentence does not start with the right piece yet." : `The first ${first === 1 ? "piece is" : first + " pieces are"} in the right place (green) – after that, the order goes wrong.`;
+    $$("#icing button").forEach(b => { if (+b.dataset.k < first) b.classList.add("right"); });
     if (this.tries >= 2) return this.done(false, msg);
     SFX.wrong();
-    $("#gFb").innerHTML = `<div class="feedback part">${msg}<br>Try once more.</div>`;
+    $("#gFb").innerHTML = `<div class="feedback part">${msg}<br>Tap the pieces after the green ones to take them off, then try once more. Tip: watch capital letters, commas, dashes and full stops.</div>`;
   },
   done(ok, msg = "") {
     const it = this.items[this.i]; this.locked = true;
@@ -2340,7 +2352,7 @@ const Ginger = {
     this.placed = it.tiles.map((t, k) => "t" + k); this.paint();
     $("#gCheck").remove(); $("#gClear").remove();
     $("#gFb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">${ok ? "<b>Beautifully iced!</b>" : (msg ? msg + "<br>" : "") + "<b>Here is the sentence:</b>"}<br><i>${esc(it.tiles.join(" "))}</i>
-      ${it.x.length ? `<br><small>The traps: ${it.x.map(x => `“${esc(x[0])}” (${esc(x[1])})`).join(" · ")}</small>` : ""}</div>
+      ${it.note ? `<br><small><b>Why this order works:</b> ${esc(it.note)}</small>` : ""}</div>
       <div class="row" style="margin-top:12px"><span class="spacer"></span><button class="btn" id="gNext">${this.i + 1 < this.items.length ? "Next heart →" : "Finish"}</button></div>`;
     $("#gNext").onclick = () => { SFX.click(); this.i++; if (this.i >= this.items.length) Round.finish(); else { this.show(); $("#station").scrollTop = 0; } };
     setTimeout(() => nearView("#gNext", "nearest"), 80);
